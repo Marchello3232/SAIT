@@ -25,6 +25,9 @@
           <button class="view-toggle view-toggle-icon" type="button" data-toggle-theme aria-pressed="false" aria-label="Переключить темную тему" title="Темная тема">
             <span class="icon icon-moon" aria-hidden="true"></span>
           </button>
+          <button class="view-toggle view-toggle-defense" type="button" data-toggle-defense aria-pressed="false" aria-label="Включить режим показа для защиты" title="Показ для защиты">
+            <span class="view-toggle-text">Защита</span>
+          </button>
           <button class="view-toggle view-toggle-print" type="button" data-print-page aria-label="Открыть версию для PDF" title="Сохранить в PDF">
             <span class="icon icon-print" aria-hidden="true"></span>
             <span class="view-toggle-text">PDF</span>
@@ -85,44 +88,57 @@
           <p class="section-tag">Источники</p>
           <h2>Интернет-ресурсы по теме</h2>
         </div>
-        <div class="resource-card-grid">
-          <article class="content-card resource-card">
+        <div class="resource-filter" data-resource-filter>
+          <button class="resource-filter-button is-active" type="button" data-filter="all">Все</button>
+          <button class="resource-filter-button" type="button" data-filter="articles">Статьи</button>
+          <button class="resource-filter-button" type="button" data-filter="reviews">Обзоры</button>
+          <button class="resource-filter-button" type="button" data-filter="reference">Справочные</button>
+        </div>
+        <div class="resource-card-grid" data-resource-grid>
+          <article class="content-card resource-card" data-category="reference">
             <span class="resource-domain">wikipedia.org</span>
+            <span class="resource-category">Справочные</span>
             <h3>Википедия</h3>
             <p>Справочная информация о генеративном искусственном интеллекте, базовых понятиях и направлениях развития технологии.</p>
             <a class="text-link" href="https://ru.wikipedia.org/wiki/Генеративный_искусственный_интеллект" target="_blank" rel="noreferrer noopener">Открыть источник</a>
           </article>
-          <article class="content-card resource-card">
+          <article class="content-card resource-card" data-category="articles">
             <span class="resource-domain">habr.com</span>
+            <span class="resource-category">Статьи</span>
             <h3>Habr</h3>
             <p>Статьи по искусственному интеллекту, автоматизации, нейросетям и современным цифровым технологиям.</p>
             <a class="text-link" href="https://habr.com/ru/hubs/artificial_intelligence/" target="_blank" rel="noreferrer noopener">Открыть источник</a>
           </article>
-          <article class="content-card resource-card">
+          <article class="content-card resource-card" data-category="articles">
             <span class="resource-domain">vc.ru</span>
+            <span class="resource-category">Статьи</span>
             <h3>VC.ru</h3>
             <p>Публикации о технологиях, маркетинге, цифровых сервисах и внедрении автоматизации в реальные процессы.</p>
             <a class="text-link" href="https://vc.ru/" target="_blank" rel="noreferrer noopener">Открыть источник</a>
           </article>
-          <article class="content-card resource-card">
+          <article class="content-card resource-card" data-category="reference">
             <span class="resource-domain">tadviser.ru</span>
+            <span class="resource-category">Справочные</span>
             <h3>TAdviser</h3>
             <p>Справочная информация о корпоративных технологиях, цифровой трансформации и отраслевых кейсах.</p>
             <a class="text-link" href="https://www.tadviser.ru/" target="_blank" rel="noreferrer noopener">Открыть источник</a>
           </article>
-          <article class="content-card resource-card">
-            <span class="resource-domain">pexels.com</span>
-            <h3>Pexels</h3>
-            <p>Фотографии из открытого фотостока, использованные на сайте как обычные визуальные примеры цифровой среды и пользовательских сценариев.</p>
-            <a class="text-link" href="https://www.pexels.com/" target="_blank" rel="noreferrer noopener">Открыть источник</a>
+          <article class="content-card resource-card" data-category="reviews">
+            <span class="resource-domain">ibm.com</span>
+            <span class="resource-category">Обзоры</span>
+            <h3>IBM: Generative AI</h3>
+            <p>Обзорный материал о генеративном искусственном интеллекте, его принципах и вариантах применения в бизнесе.</p>
+            <a class="text-link" href="https://www.ibm.com/topics/generative-ai" target="_blank" rel="noreferrer noopener">Открыть источник</a>
           </article>
-          <article class="content-card resource-card">
-            <span class="resource-domain">unsplash.com</span>
-            <h3>Unsplash</h3>
-            <p>Источник обычной фотографии технологического рабочего места, использованной в оформлении сайта.</p>
-            <a class="text-link" href="https://unsplash.com/" target="_blank" rel="noreferrer noopener">Открыть источник</a>
+          <article class="content-card resource-card" data-category="reviews">
+            <span class="resource-domain">microsoft.com</span>
+            <span class="resource-category">Обзоры</span>
+            <h3>Microsoft AI</h3>
+            <p>Обзорные материалы о современных ИИ-технологиях, сценариях использования и месте генеративных систем в цифровой среде.</p>
+            <a class="text-link" href="https://www.microsoft.com/ai" target="_blank" rel="noreferrer noopener">Открыть источник</a>
           </article>
         </div>
+        <p class="resource-note optional-section" data-defense-hide>Использованные фотографии на сайте взяты из открытых фотостоков и встроены как обычные визуальные примеры цифровой среды.</p>
       </div>
     </section>
   </main>

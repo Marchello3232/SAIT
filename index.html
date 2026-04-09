@@ -25,6 +25,9 @@
           <button class="view-toggle view-toggle-icon" type="button" data-toggle-theme aria-pressed="false" aria-label="Переключить темную тему" title="Темная тема">
             <span class="icon icon-moon" aria-hidden="true"></span>
           </button>
+          <button class="view-toggle view-toggle-defense" type="button" data-toggle-defense aria-pressed="false" aria-label="Включить режим показа для защиты" title="Показ для защиты">
+            <span class="view-toggle-text">Защита</span>
+          </button>
           <button class="view-toggle view-toggle-print" type="button" data-print-page aria-label="Открыть версию для PDF" title="Сохранить в PDF">
             <span class="icon icon-print" aria-hidden="true"></span>
             <span class="view-toggle-text">PDF</span>
@@ -77,6 +80,32 @@
     </section>
 
     <section class="page-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-tag">Актуальность</p>
+          <h2>Почему тема важна сейчас</h2>
+        </div>
+        <div class="fact-grid">
+          <article class="mini-card fact-card">
+            <strong class="fact-number">24/7</strong>
+            <h3>Постоянный поток информации</h3>
+            <p>Цифровые платформы требуют публикаций, ответов и обновлений почти без остановки.</p>
+          </article>
+          <article class="mini-card fact-card">
+            <strong class="fact-number">x10</strong>
+            <h3>Рост объема материалов</h3>
+            <p>Бизнесу нужно выпускать больше текстов, карточек, сообщений и визуального контента.</p>
+          </article>
+          <article class="mini-card fact-card">
+            <strong class="fact-number">1</strong>
+            <h3>Человек остается редактором</h3>
+            <p>Автоматизация ускоряет работу, но качество и достоверность все равно проверяет человек.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section optional-section" data-defense-hide>
       <div class="container">
         <div class="home-about-grid">
           <article class="content-card home-about-card">
@@ -145,7 +174,7 @@
           <p class="section-tag">Ключевые термины</p>
           <h2>Коротко о главных понятиях</h2>
         </div>
-        <div class="term-grid term-grid-wide">
+        <div class="term-grid term-grid-wide optional-section" data-defense-hide>
           <article class="mini-card term-card">
             <h3>Алгоритм</h3>
             <p>Последовательность действий, по которой система анализирует данные и формирует результат.</p>
